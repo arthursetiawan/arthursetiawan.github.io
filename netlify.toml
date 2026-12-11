@@ -1,0 +1,5 @@
+# Portfolio is static HTML on GitHub Pages (.nojekyll). Override legacy Netlify
+# UI settings that still run Jekyll and publish ./_site.
+[build]
+  command = "true"
+  publish = "."
